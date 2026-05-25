@@ -4,8 +4,8 @@
 # Duplicates (same email) are deduped — first occurrence wins.
 #
 # Example:
-#   firstname.lastname@yourdomain.com:SuperSecret123
-#   alt.user@yourdomain.com:AnotherPass456
+#   anfq3714@ghuly.com:Bobon123
+#   anfq3714@ghuly.com:Bobon123
 #
 # Use-state is tracked in accounts/gsuite.state.json — the runner skips
 # accounts already marked success / failed. Delete the state file to retry.
